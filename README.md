@@ -3,8 +3,8 @@ Dashboard interactivo sobre la dinámica de precios y volatilidad en Perú (2020
 # Análisis de la Inflación en Perú (2020 - 2025)
 
 Este proyecto analiza la dinámica de precios al consumidor en Perú post-pandemia, identificando los principales drivers de volatilidad y la correlación entre sectores clave.
-![dashboard_inflación_page-0001](https://github.com/user-attachments/assets/47f12c33-f23e-4f83-8a6e-7072c731ae22)
 
+![dashboard_inflación_page-0001 (1)](https://github.com/user-attachments/assets/b827d0b6-cc73-4a37-a283-af7ea81070d4)
 
 
 ## Objetivos del Proyecto
